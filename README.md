@@ -9,7 +9,7 @@ No server needed.
 
 ## First time setup
 ```powershell
-cd "J:\CODING\Projects\PDF Compressor\desktop-app"
+cd "folder path"
 npm install
 ```
 If the Electron binary didn't download, run:
@@ -19,7 +19,7 @@ node node_modules/electron/install.js
 
 ## Run
 ```powershell
-cd "J:\CODING\Projects\PDF Compressor\desktop-app"
+cd "folder path"
 npx electron .
 ```
 or the wrapper:
