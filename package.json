@@ -1,0 +1,52 @@
+{
+  "name": "pdf-compressor",
+  "productName": "PDF Compressor",
+  "version": "1.0.0",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "pack": "electron-builder --dir",
+    "dist": "electron-builder"
+  },
+  "devDependencies": {
+    "electron": "^33.0.0",
+    "electron-builder": "^24.13.3"
+  },
+  "build": {
+    "appId": "com.pdfcompressor.app",
+    "productName": "PDF Compressor",
+    "copyright": "Copyright © 2026",
+    "directories": {
+      "output": "release"
+    },
+    "files": [
+      "main.js",
+      "preload.js",
+      "renderer.html",
+      "vendor/**"
+    ],
+    "extraResources": [
+      {
+        "from": "vendor/qpdf",
+        "to": "vendor/qpdf"
+      }
+    ],
+    "win": {
+      "target": [
+        {
+          "target": "nsis",
+          "arch": ["x64"]
+        }
+      ]
+    },
+    "nsis": {
+      "oneClick": false,
+      "allowToChangeInstallationDirectory": true,
+      "createDesktopShortcut": true,
+      "createStartMenuShortcut": true,
+      "shortcutName": "PDF Compressor",
+      "perMachine": false
+    },
+    "publish": null
+  }
+}
